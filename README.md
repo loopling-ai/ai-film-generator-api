@@ -5,6 +5,12 @@ One brief in, the finished film back: script, every shot, voiceover, music and e
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
+<a href="https://loopling.ai/studio-1"><img src="https://loopling.ai/landing/media/studio-api-wish-1280-476590fea4.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
+
+**Crossing** · 5:16 · 18 scenes · no words spoken. Made by Studio 1 from this one brief, as the [Studio 1 page](https://loopling.ai/studio-1) shows it:
+
+> A stray cat chases a butterfly across the road. A car brakes, a pickup hits it, traffic backs up, and each delay sets off the next until the world ends. Then the cat gets its butterfly. No dialogue, no narration: everything is told in exaggerated physical comedy. American-style 3D animation, dark, with orange as the only bright colour.
+
 ## One call
 
 ```bash
@@ -12,7 +18,11 @@ curl https://loopling.ai/v1/films \
   -H "Authorization: Bearer $LOOPLING_API_KEY" \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: film-001" \
-  -d '{"brief":"A launch film for a ceramic pour-over kettle: morning light, slow pours, one line of voice at the end.","seconds":30,"reference_image_urls":["https://example.com/kettle.jpg"]}'
+  -d '{
+    "brief": "A launch film for a ceramic pour-over kettle: morning light, slow pours, one line of voice at the end.",
+    "seconds": 30,
+    "reference_image_urls": ["https://example.com/kettle.jpg"]
+  }'
 ```
 
 You get a `film_…` id at once, and the film when it is done. A 60-second film takes about 40 minutes.
@@ -24,7 +34,6 @@ You get a `film_…` id at once, and the film when it is done. A 60-second film 
   "status": "making",
   "seconds": 30,
   "aspect_ratio": "16:9",
-  "price": { "usd": 14, "list_usd": 14, "volume_tier": "standard", "percent_off": 0 },
   "assumptions": ["Frame: 16:9 (wide), as none was given."],
   "script": {
     "title": "First Pour",
@@ -38,7 +47,7 @@ You get a `film_…` id at once, and the film when it is done. A 60-second film 
 }
 ```
 
-Shortened here. [The whole object](https://loopling.ai/developers/docs/films#status).
+Shortened here: the film also carries its `price`, `materials`, `milestones` and more. [The whole object](https://loopling.ai/developers/docs/films#sec-status).
 
 ## Python
 
@@ -95,21 +104,14 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## Price
 
-One price per film, set by its script, before the first shot.
-
-| Length | Usually | Range |
-| --- | --- | --- |
-| 30 seconds | $14 | $12–$19 |
-| 60 seconds | $20 | $16–$26 |
-| 90 seconds | $25 | $20–$33 |
-| 2 minutes | $31 | $25–$40 |
-| 3 minutes | $41 | $33–$54 |
+One price per film, set by its script, before the first shot. What each length usually costs is on the [Studio 1 page](https://loopling.ai/studio-1).
 
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
-- **Re-cuts are free.** Re-shot seconds are priced before they are made.
-- **Volume.** 5% off from $1,000 of top-ups in 30 days, 10% from $5,000, custom from $20,000.
+- **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them. A shot the studio got wrong against your script is made again at no charge.
+- **Re-shot seconds and new footage are priced before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
+- **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
 
 ## Show it a video. Get your own.
 
@@ -135,4 +137,4 @@ No concurrency limit. No watermark.
 
 ## Need raw clips?
 
-[Seedance 2.5, HappyWan and MAGI-2](https://loopling.ai/developers) by the second, on the same key.
+[Seedance 2.5, HappyWan, MAGI-2 and Kling 4.5](https://loopling.ai/developers) by the second, on the same key: [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api).
