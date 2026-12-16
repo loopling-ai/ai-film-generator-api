@@ -1,11 +1,11 @@
-# AI film generator API
+# Studio 1: AI film generator API
 
 **Video models make shots. Studio 1 makes the film.**
 One brief in, the finished film back: script, every shot, voiceover, music and edit in one API call. 5 seconds to 15 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
-<a href="https://loopling.ai/studio-1"><img src="https://loopling.ai/landing/media/studio-api-wish-1280-476590fea4.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
+<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
 
 **Crossing** · 5:16 · 18 scenes · no words spoken. Made by Studio 1 from this one brief, as the [Studio 1 page](https://loopling.ai/studio-1) shows it:
 
