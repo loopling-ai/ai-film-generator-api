@@ -137,4 +137,20 @@ No concurrency limit. No watermark.
 
 ## Need raw clips?
 
-[Seedance 2.5, HappyWan, MAGI-2 and Kling 4.5](https://loopling.ai/developers) by the second, on the same key: [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api).
+Every [video model](https://loopling.ai/developers) by the second, on the same key:
+
+<!-- prices:start siblings self=none omit=film -->
+| Model | `model` | From, per second | Length | Code |
+| --- | --- | ---: | --- | --- |
+| Seedance 2.5 | `seedance-2.5` | $0.0791 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.0 | `seedance-2.0` | $0.0541 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| MAGI-2 | `magi-2` | $0.0616 at 1080p | 4–30 s | [magi-2-api](https://github.com/loopling-ai/magi-2-api) |
+| HappyWan | `happywan` | $0.0385 at 480p | 2–45 s | [happywan-api](https://github.com/loopling-ai/happywan-api) |
+| Kling 4.5 | `kling-4.5` | $0.0377 at 480p | 3–45 s | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) |
+| Muse Video 2 | `muse-video-2` | $0.0616 at 720p | 4–30 s | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) |
+
+All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). From [`/v1/models`](https://loopling.ai/v1/models), read on December 18, 2026.
+<!-- prices:end -->
