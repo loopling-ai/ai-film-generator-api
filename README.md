@@ -148,6 +148,8 @@ Every [video model](https://loopling.ai/developers) by the second, on the same k
 | --- | --- | ---: | --- | --- |
 | Seedance 2.5 | `seedance-2.5` | $0.0791 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.6 | `seedance-2.6` | $0.1945 at 720p | 4–30 s | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) |
+| Seedance 2.6 Flash | `seedance-2.6-flash` | $0.0781 at 720p | 4–30 s | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) |
 | Seedance 2.0 | `seedance-2.0` | $0.0541 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
