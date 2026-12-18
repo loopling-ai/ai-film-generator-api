@@ -118,13 +118,16 @@ One price per film, set by its script, before the first shot. What each length u
 
 ```json
 {
-  "brief": "Our ceramic kettle in place of the coffee machine, and our line at the end: Slow down. Pour well.",
-  "reference_video_url": "https://example.com/reference.mp4",
-  "reference_image_urls": ["https://example.com/kettle.jpg"]
+  "brief": "Our hot-air balloon in place of the paper boat, crossing the same wet neon street, and our line at the end: Go slowly. See more.",
+  "reference_video_url": "https://loopling.ai/landing/media/seedance-sample25flash-1280-h264-7f0a97163e.mp4",
+  "reference_image_urls": ["https://raw.githubusercontent.com/loopling-ai/comfyui-loopling-video/main/docs/references/balloon.webp"],
+  "max_price_usd": 0
 }
 ```
 
 The film follows the reference's shots, pace, camera and look. The subject, the story and the words stay yours. Send only what you hold the rights to.
+
+The clip and the image here are ones we host: put your own in their place. With `"max_price_usd": 0` the film waits at `awaiting_approval` with its script and its price, and nothing is made or charged until you approve it.
 
 ## What it takes
 
