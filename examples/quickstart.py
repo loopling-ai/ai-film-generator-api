@@ -1,6 +1,7 @@
 """Needs LOOPLING_API_KEY and the requests package."""
 import os
 import time
+import uuid
 
 import requests
 
@@ -9,19 +10,20 @@ HEADERS = {"Authorization": f"Bearer {os.environ['LOOPLING_API_KEY']}"}
 
 res = requests.post(
     API,
-    headers={**HEADERS, "Idempotency-Key": "film-001"},
+    headers={**HEADERS, "Idempotency-Key": str(uuid.uuid4())},  # send the same key again to retry this same film
     json={
         "brief": "A launch film for a ceramic pour-over kettle: "
         "morning light, slow pours, one line of voice at the end.",
         "seconds": 30,
-        "reference_image_urls": ["https://example.com/kettle.jpg"],
     },
 )
 res.raise_for_status()
 film_id = res.json()["id"]
 
 while True:
-    film = requests.get(f"{API}/{film_id}", headers=HEADERS).json()
+    poll = requests.get(f"{API}/{film_id}", headers=HEADERS)
+    poll.raise_for_status()
+    film = poll.json()
     if film["status"] == "delivered":
         break
     if film["status"] == "awaiting_approval":
