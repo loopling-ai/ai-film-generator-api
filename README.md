@@ -162,6 +162,8 @@ Every [video model](https://loopling.ai/developers) by the second, on the same k
 All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). From [`/v1/models`](https://loopling.ai/v1/models), read on December 21, 2026.
 <!-- prices:end -->
 
+Images on the same key: Google's Nano Banana 3, from a prompt or up to 14 images of yours, at 1K or 2K: [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api).
+
 ---
 
 loopling is an independent API provider, not affiliated with the models' makers.
