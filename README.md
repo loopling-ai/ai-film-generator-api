@@ -105,13 +105,20 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## Price
 
-One price per film, set by its script, before the first shot. What each length usually costs is on the [Studio 1.1 page](https://loopling.ai/studio-1).
+**$0.45 a second of finished film, whatever its script.** Told before the first shot.
+
+| Length | Price |
+| --- | --- |
+| 15 seconds | $6.75 |
+| 30 seconds | $13.50 |
+| 60 seconds | $27 |
+| 3 minutes | $81 |
 
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
 - **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them. A shot the studio got wrong against your script is made again at no charge.
-- **Re-shot seconds and new footage are priced before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
+- **Re-shot seconds and new footage are $0.45 a second too, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
 - **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
 
 ## Show it a video. Get your own.
