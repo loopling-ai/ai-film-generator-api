@@ -1,13 +1,13 @@
-# Studio 1: AI film generator API
+# Studio 1.1: AI film generator API
 
-**Video models make shots. Studio 1 makes the film.**
+**Video models make shots. Studio 1.1 makes the film.**
 One brief in, the finished film back: script, every shot, voiceover, music and edit in one API call. 5 seconds to 15 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
-<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
+<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1.1 from one brief"></a>
 
-**Crossing** · 5:16 · 18 scenes · no words spoken. Made by Studio 1 from this one brief, as the [Studio 1 page](https://loopling.ai/studio-1) shows it:
+**Crossing** · 5:16 · 18 scenes · no words spoken. Made by Studio 1.1 from this one brief, as the [Studio 1.1 page](https://loopling.ai/studio-1) shows it:
 
 > A stray cat chases a butterfly across the road. A car brakes, a pickup hits it, traffic backs up, and each delay sets off the next until the world ends. Then the cat gets its butterfly. No dialogue, no narration: everything is told in exaggerated physical comedy. American-style 3D animation, dark, with orange as the only bright colour.
 
@@ -96,7 +96,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## A clip, or the film
 
-| | A video model | Studio 1 |
+| | A video model | Studio 1.1 |
 | --- | --- | --- |
 | You send | A prompt for each shot | One brief |
 | You get | One shot | The film |
@@ -105,7 +105,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## Price
 
-One price per film, set by its script, before the first shot. What each length usually costs is on the [Studio 1 page](https://loopling.ai/studio-1).
+One price per film, set by its script, before the first shot. What each length usually costs is on the [Studio 1.1 page](https://loopling.ai/studio-1).
 
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
