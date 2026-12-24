@@ -154,6 +154,8 @@ curl https://loopling.ai/v1/films \
 
 `continues` takes the id of an earlier film of yours, and the new one keeps its people, places, look and sound. A 90-second episode is $40.50, ten are $405. [Go on from a film](https://loopling.ai/developers/docs/films#sec-continues).
 
+A whole series from one file, ready to run: [AI Short Drama Maker](https://github.com/loopling-ai/ai-short-drama-maker).
+
 ## What it takes
 
 - `brief`: the only required field, up to 64,000 characters.
