@@ -1,7 +1,7 @@
 # Studio 1.1: AI film generator API
 
 **Video models make shots. Studio 1.1 makes the film.**
-One brief in, the finished film back: script, every shot, voiceover, music and edit in one API call. 5 seconds to 15 minutes.
+One brief in, the finished film back: script, every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
@@ -24,7 +24,7 @@ curl https://loopling.ai/v1/films \
   }'
 ```
 
-The answer is `202` with a `film_…` id and `"status": "queued"`. Read it again with `GET /v1/films/{id}`: once the script is written it looks like this, and it carries the film when it is done. A 60-second film takes about 40 minutes.
+The answer is `202` with a `film_…` id and `"status": "queued"`. Read it again with `GET /v1/films/{id}`: once the script is written it looks like this, and it carries the film when it is done.
 
 ```json
 {
@@ -101,7 +101,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 | You send | A prompt for each shot | One brief |
 | You get | One shot | The film |
 | Script, voiceover, music, edit | Yours to do | In it |
-| Length | Up to 60 seconds a clip | 5 seconds to 15 minutes |
+| Length | Up to 60 seconds a clip | 15 seconds to 40 minutes |
 
 ## Price
 
@@ -139,8 +139,8 @@ The clip and the image here are ones we host: put your own in their place. With 
 ## What it takes
 
 - `brief`: the only required field, up to 64,000 characters.
-- `seconds`: 5 to 900. Default 30.
-- `aspect_ratio`: `16:9` or `9:16`, at 1080p.
+- `seconds`: 15 to 2400. Default 30.
+- `aspect_ratio`: `16:9`, `9:16`, `21:9`, `4:3`, `3:4` or `1:1`, at 1080p.
 - `references`: your founder, product, logo, voice, music, documents, pages. Up to 70 with your images.
 - `previs`: hard shots are rehearsed in 3D first. `off` skips it.
 
