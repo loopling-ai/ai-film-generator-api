@@ -134,7 +134,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 }
 ```
 
-The film follows the reference's shots, pace, camera and look. The subject, the story and the words stay yours. Send only what you hold the rights to.
+The film follows the reference's shots, pace, camera and look. The subject, the story and the words stay yours. Send only what you hold the rights to. The same, without code: [Remake a video with AI](https://loopling.ai/guides/remake-a-video).
 
 The clip and the image here are ones we host: put your own in their place. With `"max_price_usd": 0` the film waits at `awaiting_approval` with its script and its price, and nothing is made or charged until you approve it.
 
@@ -161,7 +161,7 @@ A whole series from one file, ready to run: [AI Short Drama Maker](https://githu
 - `brief`: the only required field, up to 64,000 characters.
 - `seconds`: 15 to 2400. Default 30.
 - `aspect_ratio`: `16:9`, `9:16`, `21:9`, `4:3`, `3:4` or `1:1`, at 1080p.
-- `references`: your founder, product, logo, voice, music, documents, pages. Up to 70 with your images.
+- `references`: your founder, product, logo, voice, music, documents, pages. Up to 70 with your images. A film made from them: [AI product launch video](https://loopling.ai/guides/product-launch-video).
 - `previs`: hard shots are rehearsed in 3D first. `off` skips it.
 
 No concurrency limit. No watermark.
@@ -182,7 +182,7 @@ Yes. Make the first episode, then send its id as `continues` with the next one. 
 
 ### How long can an AI film be?
 
-15 seconds to 40 minutes in one film, at 1080p.
+15 seconds to 40 minutes in one film, at 1080p. A long one, worked through: [How to make a 10-minute AI video with consistent characters](https://loopling.ai/guides/10-minute-ai-video).
 
 ### How is it different from a text-to-video API?
 
