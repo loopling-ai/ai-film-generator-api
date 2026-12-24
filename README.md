@@ -1,7 +1,9 @@
 # Studio 1.1: AI film generator API
 
 **Video models make shots. Studio 1.1 makes the film.**
-One brief in, the finished film back: script, every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
+Your script or a brief in, the finished film back: every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
+
+The Studio 1.1 API costs $0.45 a second of finished film: $13.50 for 30 seconds, $27 for 60 seconds, $81 for 3 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
