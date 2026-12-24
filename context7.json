@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Studio 1.1: AI Film Generator API",
+  "description": "Send one written brief to the Studio 1.1 API and get a finished film back, 15 seconds to 40 minutes long, with its script, shots, voices, music and edit done.",
+  "excludeFolders": [
+    "scripts",
+    ".github"
+  ],
+  "rules": [
+    "Send the header Authorization: Bearer $LOOPLING_API_KEY. Read the key from the environment on a server, never in a browser or a mobile app.",
+    "POST /v1/films with brief and seconds answers 202 with a film_ id. Store it. seconds is 15 to 2400.",
+    "Set webhook_url and wait for the film.delivered event instead of polling.",
+    "To read the script before anything is filmed, send max_price_usd: 0, then POST /v1/films/{id}/approve. Without it, a film up to 15 minutes starts by itself.",
+    "Read what a film will cost from estimate in the first answer. Do not hardcode it.",
+    "A failed film is not charged.",
+    "Send an Idempotency-Key header with every order, so a retry never starts a second film."
+  ]
+}
