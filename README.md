@@ -113,6 +113,8 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 | 30 seconds | $13.50 |
 | 60 seconds | $27 |
 | 3 minutes | $81 |
+| 10 minutes | $270 |
+| 40 minutes | $1,080 |
 
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
@@ -136,6 +138,22 @@ The film follows the reference's shots, pace, camera and look. The subject, the 
 
 The clip and the image here are ones we host: put your own in their place. With `"max_price_usd": 0` the film waits at `awaiting_approval` with its script and its price, and nothing is made or charged until you approve it.
 
+## A series with the same people
+
+```bash
+curl https://loopling.ai/v1/films \
+  -H "Authorization: Bearer $LOOPLING_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "brief": "Episode 2. Mara finds the letter her sister hid, and reads it aloud at dinner.",
+    "seconds": 90,
+    "aspect_ratio": "9:16",
+    "continues": "film_8c1d4e07b93a4f61a0d27e5c19b84f3d"
+  }'
+```
+
+`continues` takes the id of an earlier film of yours, and the new one keeps its people, places, look and sound. A 90-second episode is $40.50, ten are $405. [Go on from a film](https://loopling.ai/developers/docs/films#sec-continues).
+
 ## What it takes
 
 - `brief`: the only required field, up to 64,000 characters.
@@ -145,6 +163,32 @@ The clip and the image here are ones we host: put your own in their place. With 
 - `previs`: hard shots are rehearsed in 3D first. `off` skips it.
 
 No concurrency limit. No watermark.
+
+## Questions
+
+### What does the AI film generator API cost?
+
+$0.45 a second of finished film, whatever its script: $27 a minute, $81 for 3 minutes, $270 for 10. A film that fails costs nothing.
+
+### Can it make a film from my own script?
+
+Yes. `brief` takes an idea or your whole script, up to 64,000 characters.
+
+### Can it make an AI short drama, episode by episode?
+
+Yes. Make the first episode, then send its id as `continues` with the next one. For a vertical drama, send `"aspect_ratio": "9:16"`.
+
+### How long can an AI film be?
+
+15 seconds to 40 minutes in one film, at 1080p.
+
+### How is it different from a text-to-video API?
+
+A text-to-video API returns one shot a request. This one returns the film: the script, every shot, the voices, the music and the edit in one MP4.
+
+### Can I read the script before anything is filmed?
+
+Yes: send `"max_price_usd": 0`. The film waits with its script and its price, and nothing is made or charged until you approve it.
 
 ## Need raw clips?
 
@@ -160,13 +204,13 @@ Every [video model](https://loopling.ai/developers) by the second, on the same k
 | Muse Video 2 | `muse-video-2` | $0.0616 at 720p | 4–30 s | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) |
 | Kling 4.5 | `kling-4.5` | $0.0377 at 480p | 3–45 s | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) |
 | Kling 4.0 | `kling-4.0` | $0.1208 at 720p | 4–30 s | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) |
-| Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 at 480p | 4–15 s | [seedance-api](https://github.com/loopling-ai/seedance-api) |
 | HappyWan | `happywan` | $0.0385 at 480p | 2–45 s | [happywan-api](https://github.com/loopling-ai/happywan-api) |
 | MAGI-2 | `magi-2` | $0.0616 at 1080p | 4–30 s | [magi-2-api](https://github.com/loopling-ai/magi-2-api) |
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 | Seedance 2.5 | `seedance-2.5` | $0.0791 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
-| Seedance 2.0 | `seedance-2.0` | $0.0541 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
-| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 at 480p | 4–15 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.0 | `seedance-2.0` | $0.0541 at 480p | 4–15 s | [seedance-api](https://github.com/loopling-ai/seedance-api) |
+| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 at 480p | 4–15 s | [seedance-api](https://github.com/loopling-ai/seedance-api) |
 
 All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). From [`/v1/models`](https://loopling.ai/v1/models), read on December 24, 2026.
 <!-- prices:end -->
