@@ -118,6 +118,8 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 | 10 minutes | $180 | $270 |
 | 40 minutes | $720 | $1,080 |
 
+A short film, an episode, a feature: [How much does an AI film cost?](https://loopling.ai/guides/ai-film-cost) An ad, beside what six agencies ask: [How much does an AI commercial cost?](https://loopling.ai/guides/ai-commercial-cost)
+
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
@@ -177,11 +179,11 @@ $0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script: $1
 
 ### Can it make a film from my own script?
 
-Yes. `brief` takes an idea or your whole script, up to 64,000 characters.
+Yes. `brief` takes your whole script or an idea, up to 64,000 characters. The same, without code: [AI movie maker: your script in, a finished film out](https://loopling.ai/guides/ai-movie-maker).
 
 ### Can it make an AI short drama, episode by episode?
 
-Yes. Make the first episode, then send its id as `continues` with the next one. For a vertical drama, send `"aspect_ratio": "9:16"`.
+Yes. Make the first episode, then send its id as `continues` with the next one. For a vertical drama, send `"aspect_ratio": "9:16"`. What a season comes to: [How much does an AI short drama episode cost?](https://loopling.ai/guides/ai-short-drama-cost)
 
 ### How long can an AI film be?
 
