@@ -3,7 +3,7 @@
 **Video models make shots. loopling 1.1 makes the film.**
 Your script or a brief in, the finished film back: every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
 
-The loopling 1.1 API costs $0.45 a second of finished film: $13.50 for 30 seconds, $27 for 60 seconds, $81 for 3 minutes.
+The loopling 1.1 API costs $0.30 a second of finished film at 720p and $0.45 at 1080p: $18 or $27 for 60 seconds, $54 or $81 for 3 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
@@ -107,22 +107,22 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## Price
 
-**$0.45 a second of finished film, whatever its script.** Told before the first shot.
+**$0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script.** Told before the first shot.
 
-| Length | Price |
-| --- | --- |
-| 15 seconds | $6.75 |
-| 30 seconds | $13.50 |
-| 60 seconds | $27 |
-| 3 minutes | $81 |
-| 10 minutes | $270 |
-| 40 minutes | $1,080 |
+| Length | 720p | 1080p |
+| --- | --- | --- |
+| 15 seconds | $4.50 | $6.75 |
+| 30 seconds | $9 | $13.50 |
+| 60 seconds | $18 | $27 |
+| 3 minutes | $54 | $81 |
+| 10 minutes | $180 | $270 |
+| 40 minutes | $720 | $1,080 |
 
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
 - **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them. A shot the studio got wrong against your script is made again at no charge.
-- **Re-shot seconds and new footage are $0.45 a second too, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
+- **Re-shot seconds and new footage are paid by the second too, at the film's own size, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
 - **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
 
 ## Show it a video. Get your own.
@@ -154,7 +154,7 @@ curl https://loopling.ai/v1/films \
   }'
 ```
 
-`continues` takes the id of an earlier film of yours, and the new one keeps its people, places, look and sound. A 90-second episode is $40.50, ten are $405. [Go on from a film](https://loopling.ai/developers/docs/films#sec-continues).
+`continues` takes the id of an earlier film of yours, and the new one keeps its people, places, look and sound. A 90-second episode is $27 at 720p or $40.50 at 1080p, ten are $270 or $405. [Go on from a film](https://loopling.ai/developers/docs/films#sec-continues).
 
 A whole series from one file, ready to run: [AI Short Drama Maker](https://github.com/loopling-ai/ai-short-drama-maker).
 
@@ -162,7 +162,8 @@ A whole series from one file, ready to run: [AI Short Drama Maker](https://githu
 
 - `brief`: the only required field, up to 64,000 characters.
 - `seconds`: 15 to 2400. Default 30.
-- `aspect_ratio`: `16:9`, `9:16`, `21:9`, `4:3`, `3:4` or `1:1`, at 1080p.
+- `resolution`: `1080p` (default) or `720p`.
+- `aspect_ratio`: `16:9`, `9:16`, `4:3`, `3:4` or `1:1`, and `21:9` at 1080p.
 - `references`: your founder, product, logo, voice, music, documents, pages. Up to 70 with your images. A film made from them: [AI product launch video](https://loopling.ai/guides/product-launch-video).
 - `previs`: hard shots are rehearsed in 3D first. `off` skips it.
 
@@ -172,7 +173,7 @@ No concurrency limit. No watermark.
 
 ### What does the AI film generator API cost?
 
-$0.45 a second of finished film, whatever its script: $27 a minute, $81 for 3 minutes, $270 for 10. A film that fails costs nothing.
+$0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script: $18 or $27 a minute, $54 or $81 for 3 minutes, $180 or $270 for 10. A film that fails costs nothing.
 
 ### Can it make a film from my own script?
 
@@ -184,7 +185,7 @@ Yes. Make the first episode, then send its id as `continues` with the next one. 
 
 ### How long can an AI film be?
 
-15 seconds to 40 minutes in one film, at 1080p. A long one, worked through: [How to make a 10-minute AI video with consistent characters](https://loopling.ai/guides/10-minute-ai-video).
+15 seconds to 40 minutes in one film, at 720p or 1080p. A long one, worked through: [How to make a 10-minute AI video with consistent characters](https://loopling.ai/guides/10-minute-ai-video).
 
 ### How is it different from a text-to-video API?
 
