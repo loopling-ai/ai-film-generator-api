@@ -1,12 +1,13 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Studio 1.1: AI Film Generator API",
-  "description": "Send one written brief to the Studio 1.1 API and get a finished film back, 15 seconds to 40 minutes long, with its script, shots, voices, music and edit done.",
+  "projectTitle": "loopling 1.1: AI Film Generator API",
+  "description": "Send one written brief to the loopling 1.1 API and get a finished film back, 15 seconds to 40 minutes long, with its script, shots, voices, music and edit done.",
   "excludeFolders": [
     "scripts",
     ".github"
   ],
   "rules": [
+    "loopling 1.1 was called Studio 1.1 until December 2026. It is the same model, and its page is still https://loopling.ai/studio-1.",
     "Send the header Authorization: Bearer $LOOPLING_API_KEY. Read the key from the environment on a server, never in a browser or a mobile app.",
     "POST /v1/films with brief and seconds answers 202 with a film_ id. Store it. seconds is 15 to 2400.",
     "Set webhook_url and wait for the film.delivered event instead of polling.",

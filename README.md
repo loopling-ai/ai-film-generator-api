@@ -1,15 +1,15 @@
-# Studio 1.1: AI film generator API
+# loopling 1.1: AI film generator API
 
-**Video models make shots. Studio 1.1 makes the film.**
+**Video models make shots. loopling 1.1 makes the film.**
 Your script or a brief in, the finished film back: every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
 
-The Studio 1.1 API costs $0.45 a second of finished film: $13.50 for 30 seconds, $27 for 60 seconds, $81 for 3 minutes.
+The loopling 1.1 API costs $0.45 a second of finished film: $13.50 for 30 seconds, $27 for 60 seconds, $81 for 3 minutes.
 
 [Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
-<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1.1 from one brief"></a>
+<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by loopling 1.1 from one brief"></a>
 
-**Crossing** · 5:16 · 18 scenes · no words spoken. Made by Studio 1.1 from this one brief, as the [Studio 1.1 page](https://loopling.ai/studio-1) shows it:
+**Crossing** · 5:16 · 18 scenes · no words spoken. Made by loopling 1.1 from this one brief, as the [loopling 1.1 page](https://loopling.ai/studio-1) shows it:
 
 > A stray cat chases a butterfly across the road. A car brakes, a pickup hits it, traffic backs up, and each delay sets off the next until the world ends. Then the cat gets its butterfly. No dialogue, no narration: everything is told in exaggerated physical comedy. American-style 3D animation, dark, with orange as the only bright colour.
 
@@ -98,7 +98,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 
 ## A clip, or the film
 
-| | A video model | Studio 1.1 |
+| | A video model | loopling 1.1 |
 | --- | --- | --- |
 | You send | A prompt for each shot | One brief |
 | You get | One shot | The film |
