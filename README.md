@@ -92,15 +92,21 @@ with open("film.mp4", "wb") as f:
 
 In production, send a `webhook_url` instead of polling: `film.delivered` tells you when it is done.
 
-## Examples
-
 The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [`examples/quickstart.py`](examples/quickstart.py).
+
+## From your own script
+
+```bash
+python examples/script_to_film.py my_script.txt 90
+```
+
+[`script_to_film.py`](examples/script_to_film.py) sends the whole file as the `brief`: a screenplay, an episode or a shot list, up to 64,000 characters. It prints every shot, every spoken line and the price, and films it once you answer `y`. Every cut is listened to before it is delivered: each spoken line is checked against the script you approved.
 
 ## A clip, or the film
 
 | | A video model | loopling 1.1 |
 | --- | --- | --- |
-| You send | A prompt for each shot | One brief |
+| You send | A prompt for each shot | Your script, or one brief |
 | You get | One shot | The film |
 | Script, voiceover, music, edit | Yours to do | In it |
 | Length | Up to 60 seconds a clip | 15 seconds to 40 minutes |
@@ -173,13 +179,13 @@ No concurrency limit. No watermark.
 
 ## Questions
 
+### Is there an API that makes a finished film from a script?
+
+Yes, this one. `POST /v1/films` takes your whole script in `brief`, up to 64,000 characters, and gives back one MP4 with every shot, the voices, the music and the edit in it. $0.30 a second at 720p, $0.45 at 1080p, no subscription. The same, without code: [AI movie maker: your script in, a finished film out](https://loopling.ai/guides/ai-movie-maker).
+
 ### What does the AI film generator API cost?
 
 $0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script: $18 or $27 a minute, $54 or $81 for 3 minutes, $180 or $270 for 10. A film that fails costs nothing.
-
-### Can it make a film from my own script?
-
-Yes. `brief` takes your whole script or an idea, up to 64,000 characters. The same, without code: [AI movie maker: your script in, a finished film out](https://loopling.ai/guides/ai-movie-maker).
 
 ### Can it make an AI short drama, episode by episode?
 

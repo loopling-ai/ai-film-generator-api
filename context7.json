@@ -3,7 +3,7 @@
   "url": "https://context7.com/loopling-ai/ai-film-generator-api",
   "public_key": "pk_t878KgILu3GRGvbZvLB59",
   "projectTitle": "loopling 1.1: AI Film Generator API",
-  "description": "Send one written brief to the loopling 1.1 API and get a finished film back, 15 seconds to 40 minutes long, with its script, shots, voices, music and edit done.",
+  "description": "Send your script or one brief to the loopling 1.1 API and get a finished film back, 15 seconds to 40 minutes long, with its script, shots, voices, music and edit done.",
   "excludeFolders": [
     "scripts",
     ".github"
@@ -12,6 +12,7 @@
     "loopling 1.1 was called Studio 1.1 until December 2026. It is the same model, and its page is still https://loopling.ai/studio-1.",
     "Send the header Authorization: Bearer $LOOPLING_API_KEY. Read the key from the environment on a server, never in a browser or a mobile app.",
     "POST /v1/films with brief and seconds answers 202 with a film_ id. Store it. seconds is 15 to 2400.",
+    "A whole script goes in brief, up to 64,000 characters. There is no separate script field.",
     "Set webhook_url and wait for the film.delivered event instead of polling.",
     "To read the script before anything is filmed, send max_price_usd: 0, then POST /v1/films/{id}/approve. Without it, a film up to 15 minutes starts by itself.",
     "Read what a film will cost from estimate in the first answer. Do not hardcode it.",
