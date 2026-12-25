@@ -121,7 +121,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
-- **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them. A shot the studio got wrong against your script is made again at no charge.
+- **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them.
 - **Re-shot seconds and new footage are paid by the second too, at the film's own size, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
 - **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
 
