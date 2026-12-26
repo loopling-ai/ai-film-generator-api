@@ -132,14 +132,19 @@ python examples/script_to_film.py my_script.txt 90
 | 10 minutes | $180 | $270 |
 | 40 minutes | $720 | $1,080 |
 
-A short film, an episode, a feature: [How much does an AI film cost?](https://loopling.ai/guides/ai-film-cost) An ad, beside what nine agencies ask: [How much does an AI commercial cost?](https://loopling.ai/guides/ai-commercial-cost) What a finished minute costs elsewhere: [AI video production company pricing](https://loopling.ai/guides/ai-video-production-company)
-
 - **Read it first.** `"max_price_usd": 0` returns the script and its price, at no charge.
 - **Cap it.** Above your `max_price_usd`, the film waits for your yes.
 - **A failed film costs nothing.**
 - **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them.
 - **Re-shot seconds and new footage are paid by the second too, at the film's own size, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
 - **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
+
+What yours comes to:
+
+- A short film, by the pages of its screenplay: [AI short film maker](https://loopling.ai/guides/ai-short-film-generator)
+- An episode or a feature: [How much does an AI film cost?](https://loopling.ai/guides/ai-film-cost)
+- An ad, by where it runs: [AI commercial maker](https://loopling.ai/guides/ai-commercial-generator). Beside what nine agencies ask: [How much does an AI commercial cost?](https://loopling.ai/guides/ai-commercial-cost)
+- What a finished minute costs elsewhere: [AI video production company pricing](https://loopling.ai/guides/ai-video-production-company)
 
 ## Show it a video. Get your own.
 
