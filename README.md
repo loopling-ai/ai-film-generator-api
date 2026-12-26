@@ -13,6 +13,14 @@ The loopling 1.1 API costs $0.30 a second of finished film at 720p and $0.45 at 
 
 > A stray cat chases a butterfly across the road. A car brakes, a pickup hits it, traffic backs up, and each delay sets off the next until the world ends. Then the cat gets its butterfly. No dialogue, no narration: everything is told in exaggerated physical comedy. American-style 3D animation, dark, with orange as the only bright colour.
 
+## With your agent
+
+```bash
+npx skills add loopling-ai/script-to-film
+```
+
+Then say to Claude Code, Codex or Cursor: *Make a film from my-script.fountain, 90 seconds, vertical.* It takes .fountain, .fdx, .docx, .txt and .md files, and says the price at both sizes first. [Script to film](https://github.com/loopling-ai/script-to-film) is also a command for your terminal.
+
 ## One call
 
 ```bash
@@ -100,7 +108,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 python examples/script_to_film.py my_script.txt 90
 ```
 
-[`script_to_film.py`](examples/script_to_film.py) sends the whole file as the `brief`: a screenplay, an episode or a shot list, up to 64,000 characters. It prints a picture of each character, every shot, every spoken line and the price, and films it once you answer `y`. Every cut is listened to before it is delivered: each spoken line is checked against the script you approved.
+[`script_to_film.py`](examples/script_to_film.py) sends the whole file as the `brief`: a screenplay, an episode or a shot list, up to 64,000 characters. It prints a picture of each character, every shot, every spoken line and the price, and films it once you answer `y`. For Final Draft and Word files, and to pick a film up again, take [script-to-film](https://github.com/loopling-ai/script-to-film). Every cut is listened to before it is delivered: each spoken line is checked against the script you approved.
 
 ## A clip, or the film
 
