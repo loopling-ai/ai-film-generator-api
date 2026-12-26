@@ -93,4 +93,4 @@ Yes: [AI video with dialogue](ai-video-with-dialogue.md).
 
 ---
 
-[The whole API](https://loopling.ai/developers/docs/films) · [Get a key](https://loopling.ai/developers/keys) · In the browser: [AI movie maker](https://loopling.ai/guides/ai-movie-maker)
+[The whole API](https://loopling.ai/developers/docs/films) · [Get a key](https://loopling.ai/developers/keys) · In the browser: [AI video with consistent characters](https://loopling.ai/guides/ai-video-generator-with-consistent-characters)

@@ -86,4 +86,4 @@ Yes. Say so in the script, or ask for a narrator. [Crossing](https://loopling.ai
 
 ---
 
-[The whole API](https://loopling.ai/developers/docs/films) · [Get a key](https://loopling.ai/developers/keys) · In the browser: [AI movie maker](https://loopling.ai/guides/ai-movie-maker)
+[The whole API](https://loopling.ai/developers/docs/films) · [Get a key](https://loopling.ai/developers/keys) · In the browser: [AI video with dialogue](https://loopling.ai/guides/ai-video-generator-with-dialogue)
