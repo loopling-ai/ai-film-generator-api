@@ -100,7 +100,7 @@ The same code as files: [`examples/quickstart.sh`](examples/quickstart.sh) and [
 python examples/script_to_film.py my_script.txt 90
 ```
 
-[`script_to_film.py`](examples/script_to_film.py) sends the whole file as the `brief`: a screenplay, an episode or a shot list, up to 64,000 characters. It prints every shot, every spoken line and the price, and films it once you answer `y`. Every cut is listened to before it is delivered: each spoken line is checked against the script you approved.
+[`script_to_film.py`](examples/script_to_film.py) sends the whole file as the `brief`: a screenplay, an episode or a shot list, up to 64,000 characters. It prints a picture of each character, every shot, every spoken line and the price, and films it once you answer `y`. Every cut is listened to before it is delivered: each spoken line is checked against the script you approved.
 
 ## A clip, or the film
 
@@ -190,6 +190,14 @@ $0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script: $1
 ### Can it make an AI short drama, episode by episode?
 
 Yes. Make the first episode, then send its id as `continues` with the next one. For a vertical drama, send `"aspect_ratio": "9:16"`. What a season comes to: [How much does an AI short drama episode cost?](https://loopling.ai/guides/ai-short-drama-cost)
+
+### Do the characters keep the same face through the whole film?
+
+Yes. Each main character's look is settled in pictures first, and every shot they are in is made from those pictures. You see them before anything is filmed: [AI video with consistent characters](docs/consistent-characters-ai-video.md).
+
+### Do the characters speak?
+
+Yes, the lines you wrote. Each spoken line is checked against your script before the film is sent: [AI video with dialogue](docs/ai-video-with-dialogue.md).
 
 ### How long can an AI film be?
 
