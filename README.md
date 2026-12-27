@@ -22,7 +22,7 @@ claude mcp add --transport http --scope user loopling https://loopling.ai/mcp  #
 codex mcp add loopling --url https://loopling.ai/mcp  # Codex
 ```
 
-For Claude itself: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=loopling&connectorUrl=https%3A%2F%2Floopling.ai%2Fmcp). You see the shots and the exact price first. A film made there runs to 15 minutes. Other apps: [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp).
+For Claude itself: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=loopling&connectorUrl=https%3A%2F%2Floopling.ai%2Fmcp). You see the shots and the exact price first. A film made there runs to 15 minutes. Step by step: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) Other apps: [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp).
 
 With your key, from a script file:
 
