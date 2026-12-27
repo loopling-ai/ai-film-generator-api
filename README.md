@@ -15,6 +15,17 @@ The loopling 1.1 API costs $0.30 a second of finished film at 720p and $0.45 at 
 
 ## With your agent
 
+In the chat, with no API key: add loopling's server, sign in, and give it your script.
+
+```bash
+claude mcp add --transport http --scope user loopling https://loopling.ai/mcp  # Claude Code
+codex mcp add loopling --url https://loopling.ai/mcp  # Codex
+```
+
+For Claude itself: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=loopling&connectorUrl=https%3A%2F%2Floopling.ai%2Fmcp). You see the shots and the exact price first. A film made there runs to 15 minutes. Other apps: [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp).
+
+With your key, from a script file:
+
 ```bash
 npx skills add loopling-ai/script-to-film
 ```
