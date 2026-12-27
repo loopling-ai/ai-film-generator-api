@@ -148,7 +148,6 @@ python examples/script_to_film.py my_script.txt 90
 - **A failed film costs nothing.**
 - **Notes that shoot nothing again cost nothing.** The edit, timing, the order of shots, captions and text, music, the voice, colour: as often as you send them.
 - **Re-shot seconds and new footage are paid by the second too, at the film's own size, told before they are made.** You approve that price, or cap it with `max_price_usd` on the change.
-- **Volume.** The same paid top-ups that set your video rate take a share off a film's price: [Volume pricing](https://loopling.ai/developers/docs/films#sec-volume).
 
 What yours comes to:
 
