@@ -1,4 +1,4 @@
-# loopling 1.1: AI film generator API
+# loopling 1.1: AI film model API
 
 **Video models make shots. loopling 1.1 makes the film.**
 Your script or a brief in, the finished film back: every shot, voiceover, music and edit in one API call. 15 seconds to 40 minutes.
@@ -206,7 +206,7 @@ No concurrency limit. No watermark.
 
 Yes, this one. `POST /v1/films` takes your whole script in `brief`, up to 64,000 characters, and gives back one MP4 with every shot, the voices, the music and the edit in it. $0.30 a second at 720p, $0.45 at 1080p, no subscription. The same, without code: [AI movie maker: your script in, a finished film out](https://loopling.ai/guides/ai-movie-maker).
 
-### What does the AI film generator API cost?
+### What does the AI film API cost?
 
 $0.30 a second of finished film at 720p, $0.45 at 1080p, whatever its script: $18 or $27 a minute, $54 or $81 for 3 minutes, $180 or $270 for 10. A film that fails costs nothing.
 
