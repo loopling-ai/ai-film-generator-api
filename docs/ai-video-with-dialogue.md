@@ -82,7 +82,7 @@ Yes: [AI video with consistent characters](consistent-characters-ai-video.md).
 
 ### Can I get a film with no dialogue?
 
-Yes. Say so in the script, or ask for a narrator. [Crossing](https://loopling.ai/studio-1) runs 5:16 without a spoken line.
+Yes. Say so in the script, or ask for a narrator. [Crossing](https://loopling.ai/loopling-1.1) runs 5:16 without a spoken line.
 
 ---
 

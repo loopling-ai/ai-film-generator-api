@@ -9,7 +9,7 @@
     ".github"
   ],
   "rules": [
-    "loopling 1.1 was called Studio 1.1 until December 2026. It is the same model, and its page is still https://loopling.ai/studio-1.",
+    "loopling 1.1 was called Studio 1.1 until December 2026. It is the same model. Its page: https://loopling.ai/loopling-1.1",
     "Send the header Authorization: Bearer $LOOPLING_API_KEY. Read the key from the environment on a server, never in a browser or a mobile app.",
     "POST /v1/films with brief and seconds answers 202 with a film_ id. Store it. seconds is 15 to 2400.",
     "A whole script goes in brief, up to 64,000 characters. There is no separate script field.",

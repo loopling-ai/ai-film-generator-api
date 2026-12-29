@@ -5,11 +5,11 @@ Your script or a brief in, the finished film back: every shot, voiceover, music 
 
 The loopling 1.1 API costs $0.30 a second of finished film at 720p and $0.45 at 1080p: $18 or $27 for 60 seconds, $54 or $81 for 3 minutes.
 
-[Watch the films](https://loopling.ai/studio-1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
+[Watch the films](https://loopling.ai/loopling-1.1) · [Get a key](https://loopling.ai/developers/keys) · [Full guide](https://loopling.ai/developers/docs/films)
 
-<a href="https://loopling.ai/studio-1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated short film made with loopling 1.1"></a>
+<a href="https://loopling.ai/loopling-1.1"><img src="assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated short film made with loopling 1.1"></a>
 
-**Crossing** · 5:16 · 18 scenes · no lines of dialogue. Its story, as the [loopling 1.1 page](https://loopling.ai/studio-1) tells it:
+**Crossing** · 5:16 · 18 scenes · no lines of dialogue. Its story, as the [loopling 1.1 page](https://loopling.ai/loopling-1.1) tells it:
 
 > A stray cat chases a butterfly across the road. A car brakes, a pickup hits it, traffic backs up, and each delay sets off the next until the world ends. Then the cat gets its butterfly. No dialogue, no narration: everything is told in exaggerated physical comedy. American-style 3D animation, dark, with orange as the only bright colour.
 
