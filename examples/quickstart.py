@@ -19,9 +19,13 @@ res = requests.post(
 )
 res.raise_for_status()
 film_id = res.json()["id"]
+print("Submitted", film_id)
 
 while True:
     poll = requests.get(f"{API}/{film_id}", headers=HEADERS)
+    if poll.status_code >= 429:  # on a 429 or a 5xx, read again
+        time.sleep(60)
+        continue
     poll.raise_for_status()
     film = poll.json()
     if film["status"] == "delivered":

@@ -61,6 +61,8 @@ while film["status"] != "delivered":
         film = post(f"/{film['id']}/approve", {"script_version": film["script"]["version"]})
     time.sleep(60)
     res = requests.get(f"{API}/{film['id']}", headers=HEADERS)
+    if res.status_code >= 429:  # on a 429 or a 5xx, read again
+        continue
     res.raise_for_status()
     film = res.json()
 

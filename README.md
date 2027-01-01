@@ -17,9 +17,16 @@ The loopling 1.1 API costs $0.30 a second of finished film at 720p and $0.45 at 
 
 In the chat, with no API key: add loopling's server, sign in, and give it your script.
 
+Claude Code: run this in a terminal, then type `/mcp` in Claude Code, pick loopling and sign in.
+
 ```bash
-claude mcp add --transport http --scope user loopling https://loopling.ai/mcp  # Claude Code
-codex mcp add loopling --url https://loopling.ai/mcp  # Codex
+claude mcp add --transport http --scope user loopling https://loopling.ai/mcp
+```
+
+Codex: run this in a terminal, then sign in on the page it opens.
+
+```bash
+codex mcp add loopling --url https://loopling.ai/mcp
 ```
 
 For Claude itself: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=loopling&connectorUrl=https%3A%2F%2Floopling.ai%2Fmcp). You see the shots and the exact price first. A film made there runs to 15 minutes. Step by step: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) Other apps: [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp).
@@ -92,9 +99,13 @@ res = requests.post(
 )
 res.raise_for_status()
 film_id = res.json()["id"]
+print("Submitted", film_id)
 
 while True:
     poll = requests.get(f"{API}/{film_id}", headers=HEADERS)
+    if poll.status_code >= 429:  # on a 429 or a 5xx, read again
+        time.sleep(60)
+        continue
     poll.raise_for_status()
     film = poll.json()
     if film["status"] == "delivered":
@@ -257,7 +268,7 @@ Every [video model](https://loopling.ai/developers) by the second, on the same k
 | Seedance 2.0 | `seedance-2.0` | $0.0541 at 480p | 4–15 s | [seedance-2.0-api](https://github.com/loopling-ai/seedance-2.0-api) |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 at 480p | 4–15 s | [seedance-2.0-api](https://github.com/loopling-ai/seedance-2.0-api) |
 
-All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
+All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). From [`/v1/models`](https://loopling.ai/v1/models), read on January 1, 2027.
 <!-- prices:end -->
 
 Images on the same key: Google's Nano Banana 3, from a prompt or up to 14 images of yours, at 1K, 2K or 4K: [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api).
